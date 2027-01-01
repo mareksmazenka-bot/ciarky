@@ -1,0 +1,17 @@
+{
+  "name": "Čiarky",
+  "short_name": "Čiarky",
+  "description": "Osobný zápisník klikov, zhybov, dipov a vlastných cvikov.",
+  "lang": "sk",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0F2F35",
+  "theme_color": "#0F2F35",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

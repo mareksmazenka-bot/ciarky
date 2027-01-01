@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Čiarky</title>
+<meta name="description" content="Osobný zápisník klikov, zhybov, dipov a vlastných cvikov.">
+<meta name="robots" content="noindex">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Čiarky">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="format-detection" content="telephone=no,date=no">
+<meta name="theme-color" content="#0F2F35">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-tally" viewBox="0 0 24 24"><path d="M5.5 5v14M10 5v14M14.5 5v14M19 5v14M2.5 16.5l19-9"/></symbol>
+    <symbol id="i-stats" viewBox="0 0 24 24"><path d="M4.5 19v-5M9.5 19V9M14.5 19v-7M19.5 19V5"/></symbol>
+    <symbol id="i-gear" viewBox="0 0 24 24"><path d="M4 8h9M19 8h1M4 16h1M11 16h9"/><circle cx="16" cy="8" r="2.6"/><circle cx="8" cy="16" r="2.6"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><path d="M14.5 5.5L8 12l6.5 6.5"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path d="M9.5 5.5L16 12l-6.5 6.5"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  </defs>
+</svg>
+<main id="view"></main>
+<nav class="tabs" aria-label="Hlavná ponuka">
+  <button type="button" data-tab="today"><svg class="ico"><use href="#i-tally"/></svg>Zápis</button>
+  <button type="button" data-tab="stats"><svg class="ico"><use href="#i-stats"/></svg>Štatistiky</button>
+  <button type="button" data-tab="more"><svg class="ico"><use href="#i-gear"/></svg>Nastavenia</button>
+</nav>
+<dialog id="sheet" aria-labelledby="sheet-title"></dialog>
+<div id="live" class="sr" aria-live="polite"></div>
+<noscript>Appka potrebuje zapnutý JavaScript.</noscript>
+<script type="module" src="app.js"></script>
+</body>
+</html>
